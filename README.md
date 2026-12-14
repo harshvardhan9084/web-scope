@@ -149,22 +149,6 @@ python3 -m http.server 8000    # → http://localhost:8000
 #    https://harshvardhan9084.github.io/web-scope
 ```
 
-## Deploy your own copy on GitHub Pages
-
-1. Create a repository (this project lives at `harshvardhan9084/web-scope`; a fork
-   works identically).
-2. Copy `index.html` (and this README) into the repository root.
-3. **Settings → Pages → Build and deployment → Deploy from a branch**, pick your
-   default branch and `/ (root)`, save.
-4. Your copy is live at `https://<username>.github.io/web-scope/` in about a minute.
-
-### Custom domain (optional)
-
-- Add a `CNAME` file (no extension, containing only your domain) to the repo root.
-- Point DNS: a `CNAME` record `www → <username>.github.io`, or `A` records for the
-  apex: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
-- Tick **Enforce HTTPS** in Pages settings (required for HSTS-preloaded TLDs
-  like `.app`).
 
 ## About the code
 
